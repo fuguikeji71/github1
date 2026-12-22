@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#0b0c0e">
+    <title>名爵 APP 下载</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            font-family: "PingFang SC", "Microsoft YaHei", "Microsoft Yahei", Arial, sans-serif;
+            background: #0b0c0e;
+            color: #fff
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            min-height: 100%
+        }
+
+        body {
+            margin: 0;
+            min-width: 320px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+            background: radial-gradient(ellipse at 50% 18%, #3d424a 0, #111215 55%, #070708 100%)
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent
+        }
+
+        img {
+            display: block;
+            max-width: 100%
+        }
+
+        .xz {
+            width: min(100%, 430px);
+            padding: 30px 22px 22px;
+            border: 1px solid #ffc659;
+            border-radius: 28px;
+            background: radial-gradient(ellipse at 90% 10%, #e3992830, transparent 42%), linear-gradient(135deg, #1d1a10, #111214 60%, #0f1012);
+            box-shadow: inset 0 0 18px #9c650066, 0 18px 50px #000a;
+            text-align: center
+        }
+
+        .xz-icon {
+            width: 96px;
+            height: 96px;
+            margin: 0 auto 14px;
+            padding: 9px;
+            display: grid;
+            place-items: center;
+            border: 1px solid #ffc659;
+            border-radius: 24px;
+            background: #0f1012;
+            box-shadow: inset 0 0 10px #9c6500aa, 0 8px 20px #0008
+        }
+
+        .xz-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain
+        }
+
+        .xz h1 {
+            margin: 0;
+            font-size: clamp(26px, 6vw, 32px);
+            font-weight: 950;
+            font-style: italic;
+            letter-spacing: 1px;
+            line-height: 1.15;
+            white-space: nowrap;
+            background: linear-gradient(#fffaca, #ffdf79 45%, #ffa815 65%, #ffeb96);
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(2px 3px 0 #683c14)
+        }
+
+        .xz-room {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin: 14px 0 4px;
+            padding: 6px 16px;
+            border: 1px solid #ffc659;
+            border-radius: 999px;
+            background: linear-gradient(#2b2a24, #151610);
+            color: #ffe6a0;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            box-shadow: inset 0 0 8px #9c650055
+        }
+
+        .xz-room strong {
+            color: #ffd76a;
+            font-size: 18px;
+            letter-spacing: 2px
+        }
+
+        .xz-sub {
+            margin: 12px 0 20px;
+            color: #c9cdd2;
+            font-size: 13px;
+            letter-spacing: .06em
+        }
+
+        .xz-btn {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            width: 100%;
+            min-height: 66px;
+            margin-bottom: 12px;
+            padding: 12px 18px;
+            border-radius: 18px;
+            text-align: left;
+            font-weight: 800;
+            transition: transform .15s ease, filter .15s ease
+        }
+
+        .xz-btn:active {
+            transform: scale(.98)
+        }
+
+        .xz-btn:hover {
+            filter: brightness(1.08);
+            transform: translateY(-2px)
+        }
+
+        .xz-btn svg {
+            width: 28px;
+            height: 28px;
+            flex: none;
+            fill: currentColor
+        }
+
+        .xz-btn b {
+            display: block;
+            font-size: 18px;
+            line-height: 1.2
+        }
+
+        .xz-btn small {
+            display: block;
+            margin-top: 2px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: .06em;
+            opacity: .78
+        }
+
+        .xz-btn.android {
+            background: linear-gradient(#fffcd1, #ffe45c 35%, #ffc400 72%, #ffe879);
+            border: 1px solid #fff2a6;
+            color: #3a2600;
+            box-shadow: inset 0 2px 2px #fffbe0, 0 2px 1px #8a5a00, 0 0 14px #ffd23a55
+        }
+
+        .xz-btn.ios {
+            background: linear-gradient(#f7f8fa, #c9ced5 45%, #8d939c 78%, #e6e8eb);
+            border: 1px solid #f2f4f6;
+            color: #1a1c20;
+            box-shadow: inset 0 2px 2px #fff, 0 2px 1px #444a53, 0 0 14px #9aa6b333
+        }
+
+        .xz-btn.support {
+            background: linear-gradient(#fff0d9, #ffb06a 38%, #ff6a2a 74%, #ffd0a0);
+            border: 1px solid #ffd2a6;
+            color: #2c1300;
+            box-shadow: inset 0 2px 2px #fff3df, 0 2px 1px #6d2200, 0 0 12px #ff7a2280
+        }
+
+        .xz-tip {
+            margin: 14px 0 0;
+            color: #9aa0a8;
+            font-size: 12px;
+            line-height: 1.6
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 16px 12px
+            }
+
+            .xz {
+                padding: 24px 16px 18px;
+                border-radius: 24px
+            }
+
+            .xz-icon {
+                width: 84px;
+                height: 84px
+            }
+
+            .xz-btn {
+                min-height: 60px;
+                padding: 10px 14px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="xz">
+        <div class="xz-icon"><img src="./4/assets/brand.bcc52fd44e0.webp" alt="名爵" width="96" height="96"></div>
+        <h1>名爵 APP 下载</h1>
+        <p class="xz-room">房间号 <strong>123789</strong></p>
+        <p class="xz-sub">官方安全下载 · 极速安装</p>
+
+        <a class="xz-btn android" href="tzmjxz.html" target="_blank" rel="noopener" aria-label="安卓下载">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 9.6h9.6c.7 0 1.2.5 1.2 1.2v6.9c0 .7-.5 1.2-1.2 1.2H7.2c-.7 0-1.2-.5-1.2-1.2v-6.9c0-.7.5-1.2 1.2-1.2Zm-2.7.2c.7 0 1.2.5 1.2 1.2v4.8a1.2 1.2 0 0 1-2.4 0V11c0-.7.5-1.2 1.2-1.2Zm15 0c.7 0 1.2.5 1.2 1.2v4.8a1.2 1.2 0 0 1-2.4 0V11c0-.7.6-1.2 1.2-1.2ZM8.9 5l-.9-1.5c-.1-.2 0-.4.2-.5.2-.1.4 0 .5.2l.9 1.6c.8-.3 1.6-.5 2.4-.5s1.6.2 2.4.5l.9-1.6c.1-.2.3-.3.5-.2.2.1.3.3.2.5L15.1 5c1.7.9 2.8 2.5 3 4.3H5.9c.2-1.8 1.3-3.4 3-4.3ZM9.2 7.6a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4Zm5.6 0a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4Z"/></svg>
+            <span><b>安卓下载</b><small>Android 官方安装</small></span>
+        </a>
+
+        <a class="xz-btn ios" href="https://bv02.cc/mjpg1xz.html" target="_blank" rel="noopener" aria-label="苹果下载">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.7-3.2.7-.7 0-1.7-.7-2.8-.7-1.4 0-2.7.8-3.4 2.1-1.5 2.5-.4 6.3 1 8.3.7 1 1.5 2.2 2.6 2.2 1 0 1.4-.7 2.7-.7 1.2 0 1.6.7 2.7.7 1.1 0 1.9-1 2.6-2 .8-1.2 1.1-2.4 1.1-2.4-.1 0-2.1-.8-2.1-3.4ZM14.5 6.1c.6-.7 1-1.7.9-2.6-.9 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.5 1 .1 1.9-.5 2.5-1.2Z"/></svg>
+            <span><b>苹果下载</b><small>iOS 官方安装</small></span>
+        </a>
+
+        <a class="xz-btn support" href="https://td1888.xyz/188/" target="_blank" rel="noopener" aria-label="在线客服">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm3 5v2h10V9H7Zm0 4v2h6v-2H7Z"/></svg>
+            <span><b>在线客服</b><small>随时为您服务</small></span>
+        </a>
+
+        <p class="xz-tip">请使用手机浏览器打开本页面<br>下载完成后按提示安装即可</p>
+    </main>
+</body>
+
+</html>
